@@ -1,0 +1,33 @@
+﻿id,title,category,series_name,period,value,unit
+murder-rate,Murders reported to the police,crime,Murder Cases,2017/18,20336,cases
+murder-rate,Murders reported to the police,crime,Murder Cases,2018/19,21022,cases
+murder-rate,Murders reported to the police,crime,Murder Cases,2019/20,21325,cases
+murder-rate,Murders reported to the police,crime,Murder Cases,2020/21,23961,cases
+murder-rate,Murders reported to the police,crime,Murder Cases,2021/22,26873,cases
+murder-rate,Murders reported to the police,crime,Murder Cases,2022/23,27494,cases
+murder-rate,Murders reported to the police,crime,Murder Cases,2023/24,26232,cases
+crime-contact,Contact crimes reported to the police,crime,Contact Crimes,2019/20,531804,cases
+crime-contact,Contact crimes reported to the police,crime,Contact Crimes,2020/21,411568,cases
+crime-contact,Contact crimes reported to the police,crime,Contact Crimes,2021/22,562874,cases
+crime-contact,Contact crimes reported to the police,crime,Contact Crimes,2022/23,585561,cases
+crime-contact,Contact crimes reported to the police,crime,Contact Crimes,2023/24,561947,cases
+crime-robbery,Robbery with aggravating circumstances,crime,Aggravated Robbery,2019/20,164389,cases
+crime-robbery,Robbery with aggravating circumstances,crime,Aggravated Robbery,2020/21,115655,cases
+crime-robbery,Robbery with aggravating circumstances,crime,Aggravated Robbery,2021/22,160007,cases
+crime-robbery,Robbery with aggravating circumstances,crime,Aggravated Robbery,2022/23,167861,cases
+crime-robbery,Robbery with aggravating circumstances,crime,Aggravated Robbery,2023/24,162618,cases
+murder-q4,"Murders reported to the police, January to March",crime,"Murder cases, January to March",Jan-Mar 2022,6083,cases
+murder-q4,"Murders reported to the police, January to March",crime,"Murder cases, January to March",Jan-Mar 2023,6289,cases
+murder-q4,"Murders reported to the police, January to March",crime,"Murder cases, January to March",Jan-Mar 2024,6536,cases
+murder-q4,"Murders reported to the police, January to March",crime,"Murder cases, January to March",Jan-Mar 2025,5727,cases
+murder-q4,"Murders reported to the police, January to March",crime,"Murder cases, January to March",Jan-Mar 2026,5181,cases
+crime-contact-q4,"Contact crimes reported to the police, January to March",crime,"Contact crimes, January to March",Jan-Mar 2022,157907,cases
+crime-contact-q4,"Contact crimes reported to the police, January to March",crime,"Contact crimes, January to March",Jan-Mar 2023,164206,cases
+crime-contact-q4,"Contact crimes reported to the police, January to March",crime,"Contact crimes, January to March",Jan-Mar 2024,171707,cases
+crime-contact-q4,"Contact crimes reported to the police, January to March",crime,"Contact crimes, January to March",Jan-Mar 2025,161672,cases
+crime-contact-q4,"Contact crimes reported to the police, January to March",crime,"Contact crimes, January to March",Jan-Mar 2026,154267,cases
+crime-robbery-q4,"Robbery with aggravating circumstances, January to March",crime,"Aggravated robbery, January to March",Jan-Mar 2022,32783,cases
+crime-robbery-q4,"Robbery with aggravating circumstances, January to March",crime,"Aggravated robbery, January to March",Jan-Mar 2023,34460,cases
+crime-robbery-q4,"Robbery with aggravating circumstances, January to March",crime,"Aggravated robbery, January to March",Jan-Mar 2024,35426,cases
+crime-robbery-q4,"Robbery with aggravating circumstances, January to March",crime,"Aggravated robbery, January to March",Jan-Mar 2025,31749,cases
+crime-robbery-q4,"Robbery with aggravating circumstances, January to March",crime,"Aggravated robbery, January to March",Jan-Mar 2026,26796,cases
