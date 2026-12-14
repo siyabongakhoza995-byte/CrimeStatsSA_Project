@@ -21,7 +21,7 @@ BARGRAPH_CrimeStats.pbix` | Power BI file - Bar graph comparing different crime 
 
 ---
 
-## ❓ Questions I Answered With SQL
+Questions I Answered With SQL
 
 1. Show all records for Murder Cases only
 2. Show the trend of murder cases from 2017 to 2024
